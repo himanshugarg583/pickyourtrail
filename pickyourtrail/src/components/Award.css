@@ -1,0 +1,16 @@
+@keyframes veho-k-imnBAB {
+    0% {
+        transform: translateX(-100vw);
+        opacity: 0.01;
+    }
+    
+    100% {
+        transform: translateX(89vw);
+        opacity: 1;
+    }
+  }
+  
+  .animation-flare {
+    animation: veho-k-imnBAB 5s linear  infinite normal none running;
+  }
+  

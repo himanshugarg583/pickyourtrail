@@ -1,0 +1,67 @@
+/* Keyframes for the background carousel animation */
+@keyframes carousel {
+    0% {
+      background-image: url('/public/images/mountain.jpg');
+    }
+    33% {
+      background-image: url('/public/images/nature.jpg');
+    }
+    66% {
+      background-image: url('/public/images/beach1.jpg');
+    }
+    100% {
+      background-image: url('/public/images/hawai.jpg');
+    }
+  }
+  
+  /* Applying the carousel animation */
+  .animate-carousel {
+    animation: carousel 15s infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+  }
+
+
+
+/* Keyframes for the background carousel animation */
+@keyframes carousel-1 {
+    0% {
+      background-image: url('/public/images/Dubai/Dubai.jpg');
+    }
+    33% {
+      background-image: url('/public/images/Maldives.jpg');
+    }
+    66% {
+      background-image: url('/public/images/Turkey/Turkey.jpg');
+    }
+    100% {
+      background-image: url('/public/images/Spain/Spain.jpg');
+    }
+  }
+
+
+
+  
+  /* Applying the carousel animation */
+  .animate-carousel-1 {
+    animation: carousel-1 15s infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+  }
+  
+  /* Overlay style for darkening the background */
+  
+
+
+
+  
+  /* Hide scrollbar for Chrome, Safari, Edge */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge, and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
